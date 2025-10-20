@@ -1,0 +1,16 @@
+* {
+  padding: 0;
+  margin: 0;
+  font-family: sans-serif;
+}
+
+.card {
+  background-color: gainsboro;
+  padding: 4px;
+  border: 1px solid rgb(214, 214, 214);
+  border-radius: 6px;
+}
+
+h1 {
+  font-size: 40px;
+}
